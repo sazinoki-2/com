@@ -16,7 +16,6 @@
 ## 📱 CSVアップロード機能
 
 - 右上の「📤 CSV」ボタンからアクセス
-- microCMS APIキー: `PQQW2vSQwvLpBj3gvJbJ2Xh0VuwLpZt89aVA`
 - サービス: `sazinoki5`
 
 ### 対応API
